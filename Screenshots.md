@@ -1,0 +1,2 @@
+## Landing page / authenticated
+![Landing page authenticated](https://raw.githubusercontent.com/alex-bretet/cloudstreetmarket.com/master/cloudstreetmarket-parent/cloudstreetmarket-webapp/src/main/webapp/img/screenshots/home.png)
