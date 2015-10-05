@@ -1,4 +1,4 @@
-* Advanced REST API, published with Swagger ([cloudstreetmarket/api/index.html](http://cloudstreetmarket/api/index.html))
+* Advanced REST API, published with Swagger ([http://cloudstreetmarket.com/api/index.html](http://cloudstreetmarket.com/api/index.html))
 * Hypermedia / HATEOAS implementation
 * Single page application managed with AngularJS
 * WebSockets (broadcast and private messaging with RabbitMQ)
