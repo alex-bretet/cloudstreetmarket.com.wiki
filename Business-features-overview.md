@@ -13,4 +13,4 @@ The application using your credentials to pull fresh Financial data from Yahoo! 
 ### Landing page / authenticated
 
 ![](https://raw.githubusercontent.com/alex-bretet/cloudstreetmarket.com/master/cloudstreetmarket-parent/cloudstreetmarket-webapp/src/main/webapp/img/screenshots/home.png)
-Implementing WebSockets, the Social activity feed located on the right-hand side of the screen is updated in realtime. (if a member a processes a transaction, you will see this information added at the top of the feed)
+Implementing WebSockets, the Social activity feed located at the right-hand side of the screen is updated in realtime (if a member a processes a transaction, you will see this information added at the top of the feed)
