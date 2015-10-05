@@ -2,7 +2,7 @@ We highlight here the visual capabilities of the application.
 
 ### Login with Yahoo!
 Being authenticated with **Yahoo!** unlocks several interactive benefits. 
-> _**We strongly recommand you to create a Yahoo! account if you don't have one yet.**_
+> _**We strongly recommend to create a Yahoo! account if you don't have one yet.**_
 
 ![](https://raw.githubusercontent.com/alex-bretet/cloudstreetmarket.com/master/cloudstreetmarket-parent/cloudstreetmarket-webapp/src/main/webapp/img/screenshots/oauth2.png)
 
