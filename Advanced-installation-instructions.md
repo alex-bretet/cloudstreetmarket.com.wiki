@@ -13,7 +13,7 @@ Add the following host alias entry to your local machine
 #### How to proxy Tomcat with Apache HTTP
 Use the versionned [httpd.conf](https://github.com/alex-bretet/cloudstreetmarket.com/blob/master/app/apache/httpd.conf): 
 
-###### At this point, you should be able to access the application from http://cloudstreetmarket.com
+> _**At this point, you should be able to access the application from http://cloudstreetmarket.com**_
 
 #### How to enable WebSocket features
 Edit Tomcat /conf/context.xml file and add the following Valve configuration:
