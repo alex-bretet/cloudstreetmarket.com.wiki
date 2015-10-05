@@ -23,3 +23,12 @@ Implementing WebSockets, the Social activity feed located at the right-hand side
 
 Once again, being authenticated with Yahoo! gives you interactive benefits such as the stocks results-lists to be updated in realtime (with the WebSocket technology).
 
+### Processing a Transaction
+
+From different places in the application (All prices search, landing page activity feed, etc.), you have the possibility to access the detail screen of a product (a stock). 
+When you create your account, you are given a virtual amount of money (USD 20000). The main idea of cloudstreetmarket.com is to make the best investments among your peers. 
+This will lead your virtual wallet to get bigger, your choices to be more influential among the community.
+Your investments can go right or wrong it doesn't cost you anything !
+
+![](https://raw.githubusercontent.com/alex-bretet/cloudstreetmarket.com/master/cloudstreetmarket-parent/cloudstreetmarket-webapp/src/main/webapp/img/screenshots/transaction.png)
+
