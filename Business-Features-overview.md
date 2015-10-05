@@ -1,0 +1,1 @@
+We highlight here the visual capabilities of the application.
