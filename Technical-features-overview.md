@@ -1,5 +1,6 @@
 * Advanced REST API, published with Swagger ([http://cloudstreetmarket.com/api/index.html](http://cloudstreetmarket.com/api/index.html))
 * Hypermedia / HATEOAS implementation
+
 Here is an example of a JSON response to a request for a Facebook stock.
 ![](https://raw.githubusercontent.com/alex-bretet/cloudstreetmarket.com/master/cloudstreetmarket-parent/cloudstreetmarket-webapp/src/main/webapp/img/screenshots/hateoas.png)
 
