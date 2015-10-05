@@ -1,0 +1,48 @@
+### Install Tomcat 8
+Deploy the 3 generated wars (portal, api & ws)
+
+### To emulate locally an OAuth2 authentication with Yahoo!
+Add the following host alias entry to your local machine 
+(In the file /etc/hosts or \WINDOWS\system32\drivers\etc\hosts if you are on windows)
+
+```
+  127.0.0.1			cloudstreetmarket.com
+```
+
+### Install Apache HTTP Server 
+### To proxy Tomcat with Apache HTTP
+Use the versionned [httpd.conf](https://github.com/alex-bretet/cloudstreetmarket.com/blob/master/app/apache/httpd.conf): 
+
+## At this point, you should be able to access the application from http://cloudstreetmarket.com
+
+### To enable WebSocket features
+Edit Tomcat /conf/context.xml file and add the following Valve configuration:
+```
+  <Valve className="edu.zipcloud.catalina.session.RedisSessionHandlerValve" asyncSupported="true"/>
+	<Manager className="edu.zipcloud.catalina.session.RedisSessionManager"
+			 host="localhost" 
+			 port="6379" 
+			 database="0" 
+			 maxInactiveInterval="60"/>
+```
+### Install the 3 following jars in Tomcat /lib directory
+* [commons-pool2-2.2.jar](https://github.com/alex-bretet/cloudstreetmarket.com/blob/master/app/tomcat/lib/commons-pool2-2.2.jar)
+* [jedis-2.5.2.jar](https://github.com/alex-bretet/cloudstreetmarket.com/blob/master/app/tomcat/lib/jedis-2.5.2.jar)
+* [tomcat-redis-session-manager-2.0-tomcat-8.jar](https://github.com/alex-bretet/cloudstreetmarket.com/blob/master/app/tomcat/lib/tomcat-redis-session-manager-2.0-tomcat-8.jar) Generated from [the fork](https://github.com/alex-bretet/tomcat-redis-session-manager ) / Not tested in production yet
+
+### Install and run MySQL Server 
+HSQLDB wass supported until [v7.0.0.RELEASE](https://github.com/alex-bretet/cloudstreetmarket.com/releases/tag/v7.0.0.RELEASE)
+
+### Create a "csm" database
+### Create a technical user 
+Identified by the credentials defined in [config file](https://github.com/alex-bretet/cloudstreetmarket.com/blob/master/cloudstreetmarket-parent/cloudstreetmarket-core/src/main/resources/META-INF/spring/csmcore-config.xml)
+
+### Install RabbitMQ Server. 
+1. Create a JMS_USER_ACTIVITY queue
+2. Enable rabbitmq_stomp plugin with the command line:
+```
+$ rabbitmq-plugins enable rabbitmq_stomp
+```
+This will change the RabbitMQ port from /127.0.0.1:52144 => /127.0.0.1:61613
+
+### Install Redis Server
