@@ -32,6 +32,7 @@ Edit Tomcat /conf/context.xml file and add the following Valve configuration:
 
 #### Install and run MySQL Server 
 HSQLDB wass supported until [v7.0.0.RELEASE](https://github.com/alex-bretet/cloudstreetmarket.com/releases/tag/v7.0.0.RELEASE)
+
 1. Create a "csm" database
 2. Create a technical user identified by the credentials defined in [config file](https://github.com/alex-bretet/cloudstreetmarket.com/blob/master/cloudstreetmarket-parent/cloudstreetmarket-core/src/main/resources/META-INF/spring/csmcore-config.xml)
 
