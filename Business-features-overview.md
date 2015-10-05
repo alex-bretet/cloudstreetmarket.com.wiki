@@ -17,3 +17,6 @@ Implementing WebSockets, the Social activity feed located at the right-hand side
 * if a member a processes a transaction, you will see this information added at the top of the feed
 * if a member likes a specific user-activity, you will see the number of likes increasing for this activty
 
+### Prices and Market > Search by markets
+
+![](https://raw.githubusercontent.com/alex-bretet/cloudstreetmarket.com/master/cloudstreetmarket-parent/cloudstreetmarket-webapp/src/main/webapp/img/screenshots/rt-stocks-list.png)
