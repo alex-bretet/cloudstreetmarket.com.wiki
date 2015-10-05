@@ -4,7 +4,6 @@ We highlight here the visual capabilities of the application.
 Being authenticated with **Yahoo!** unlocks several interactive benefits. 
 > _**We strongly recommand you to create a Yahoo! account if you don't have one yet.**_
 
-
 ![](https://raw.githubusercontent.com/alex-bretet/cloudstreetmarket.com/master/cloudstreetmarket-parent/cloudstreetmarket-webapp/src/main/webapp/img/screenshots/oauth2.png)
 
 The application using your credentials to pull fresh Financial data from Yahoo! Finance, you can be assured that the financial information you are seeing through the application is the latest in date (like here for example while browsing US Financial Indices)
