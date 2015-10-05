@@ -46,4 +46,4 @@ This will change the RabbitMQ port from /127.0.0.1:52144 => /127.0.0.1:61613
 
 #### Install Redis Server
 
-#### Enjoy :trumpet: :hear_no_evil: :sparkles:
+#### Enjoy! :trumpet: :hear_no_evil: :sparkles:
