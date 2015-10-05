@@ -20,3 +20,6 @@ Implementing WebSockets, the Social activity feed located at the right-hand side
 ### Prices and Market > Search by markets
 
 ![](https://raw.githubusercontent.com/alex-bretet/cloudstreetmarket.com/master/cloudstreetmarket-parent/cloudstreetmarket-webapp/src/main/webapp/img/screenshots/rt-stocks-list.png)
+
+Once again, being authenticated with Yahoo! gives you interactive benefits such as the stocks results-lists to be updated in realtime, again with the WebSocket technology.
+
