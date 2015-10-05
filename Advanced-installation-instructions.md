@@ -11,7 +11,7 @@ Add the following host alias entry to your local machine
 
 #### Install Apache HTTP Server 
 #### How to proxy Tomcat with Apache HTTP
-Use the versionned [httpd.conf](https://github.com/alex-bretet/cloudstreetmarket.com/blob/master/app/apache/httpd.conf): 
+Use the versionned [httpd.conf](https://github.com/alex-bretet/cloudstreetmarket.com/blob/master/app/apache/httpd.conf)
 
 > _**At this point, you should be able to access the application from http://cloudstreetmarket.com**_
 
@@ -32,7 +32,6 @@ Edit Tomcat /conf/context.xml file and add the following Valve configuration:
 
 #### Install and run MySQL Server 
 HSQLDB wass supported until [v7.0.0.RELEASE](https://github.com/alex-bretet/cloudstreetmarket.com/releases/tag/v7.0.0.RELEASE)
-
 1. Create a "csm" database
 2. Create a technical user identified by the credentials defined in [config file](https://github.com/alex-bretet/cloudstreetmarket.com/blob/master/cloudstreetmarket-parent/cloudstreetmarket-core/src/main/resources/META-INF/spring/csmcore-config.xml)
 
