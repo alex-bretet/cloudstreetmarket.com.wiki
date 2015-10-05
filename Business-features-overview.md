@@ -32,3 +32,15 @@ Your investments can go right or wrong it doesn't cost you anything !
 
 ![](https://raw.githubusercontent.com/alex-bretet/cloudstreetmarket.com/master/cloudstreetmarket-parent/cloudstreetmarket-webapp/src/main/webapp/img/screenshots/transaction.png)
 
+
+### Wallet status / Current investments
+
+From the menu Login > Wallet, you can access your wallet:
+
+![](https://raw.githubusercontent.com/alex-bretet/cloudstreetmarket.com/master/cloudstreetmarket-parent/cloudstreetmarket-webapp/src/main/webapp/img/screenshots/wallet.png)
+
+### Multi-language support
+
+From the menu Login > Preference, you can tweak your account and change your language preference:
+
+![](https://raw.githubusercontent.com/alex-bretet/cloudstreetmarket.com/master/cloudstreetmarket-parent/cloudstreetmarket-webapp/src/main/webapp/img/screenshots/language.png)
