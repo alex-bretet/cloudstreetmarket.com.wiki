@@ -36,7 +36,7 @@ _Because HSQLDB was only embedded until [v7.0.0.RELEASE](https://github.com/alex
 In MySQL Server:
 
 1. Create a "csm" database
-2. Create a technical user identified by the credentials defined in the config file [csmcore-config.xml](https://github.com/alex-bretet/cloudstreetmarket.com/blob/master/cloudstreetmarket-parent/cloudstreetmarket-core/src/main/resources/META-INF/spring/csmcore-config.xml)
+2. Create a technical user identified by the credentials defined in the config file [csmcore-config.xml](https://github.com/alex-bretet/cloudstreetmarket.com/blob/master/cloudstreetmarket-parent/cloudstreetmarket-core/src/main/resources/META-INF/spring/csmcore-config.xml) (bean dataSource)
 
 #### Install RabbitMQ Server. 
 1. Create a JMS_USER_ACTIVITY queue
