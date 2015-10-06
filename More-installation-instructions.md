@@ -31,10 +31,11 @@ Edit Tomcat /conf/context.xml file and add the following Valve configuration:
 * [tomcat-redis-session-manager-2.0-tomcat-8.jar](https://github.com/alex-bretet/cloudstreetmarket.com/blob/master/app/tomcat/lib/tomcat-redis-session-manager-2.0-tomcat-8.jar) Generated from [the fork](https://github.com/alex-bretet/tomcat-redis-session-manager ) / Not tested in production yet
 
 #### Install and run MySQL Server 
-HSQLDB wass supported until [v7.0.0.RELEASE](https://github.com/alex-bretet/cloudstreetmarket.com/releases/tag/v7.0.0.RELEASE)
+Because HSQLDB was only embedded until [v7.0.0.RELEASE](https://github.com/alex-bretet/cloudstreetmarket.com/releases/tag/v7.0.0.RELEASE)
 
+In MySQL Server:
 1. Create a "csm" database
-2. Create a technical user identified by the credentials defined in [config file](https://github.com/alex-bretet/cloudstreetmarket.com/blob/master/cloudstreetmarket-parent/cloudstreetmarket-core/src/main/resources/META-INF/spring/csmcore-config.xml)
+2. Create a technical user identified by the credentials defined in the config file [csmcore-config.xml](https://github.com/alex-bretet/cloudstreetmarket.com/blob/master/cloudstreetmarket-parent/cloudstreetmarket-core/src/main/resources/META-INF/spring/csmcore-config.xml)
 
 #### Install RabbitMQ Server. 
 1. Create a JMS_USER_ACTIVITY queue
