@@ -31,7 +31,7 @@ Edit Tomcat /conf/context.xml file and add the following Valve configuration:
 * [tomcat-redis-session-manager-2.0-tomcat-8.jar](https://github.com/alex-bretet/cloudstreetmarket.com/blob/master/app/tomcat/lib/tomcat-redis-session-manager-2.0-tomcat-8.jar) Generated from [the fork](https://github.com/alex-bretet/tomcat-redis-session-manager ) / Not tested in production yet
 
 #### Install and run MySQL Server 
-Because HSQLDB was only embedded until [v7.0.0.RELEASE](https://github.com/alex-bretet/cloudstreetmarket.com/releases/tag/v7.0.0.RELEASE)
+_Because HSQLDB was only embedded until [v7.0.0.RELEASE](https://github.com/alex-bretet/cloudstreetmarket.com/releases/tag/v7.0.0.RELEASE)_
 
 In MySQL Server:
 
