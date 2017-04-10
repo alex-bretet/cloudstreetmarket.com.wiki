@@ -49,14 +49,11 @@ Basically:
 `mvn clean install -Pcsm_dev`
 
 You should see the following steps in the Maven build stacktrace:
+
 `[INFO] Creating schema "csm" ...`
-
 `[INFO] Creating Metadata table: "csm"."schema_version"`
-
 `[INFO] Current version of schema "csm": 0`
-
 `[INFO] Migrating schema "csm" to version 1.0`
-
 `[INFO] Successfully applied 1 migration to schema "csm" (execution time 00:00.883s).`
 
 #### Install RabbitMQ Server. 
