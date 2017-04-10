@@ -74,9 +74,9 @@ $ rabbitmq-plugins enable rabbitmq_stomp
 This will change the RabbitMQ port from /127.0.0.1:52144 => /127.0.0.1:61613
 
 #### Install the Redis Server
-Please refer to the chapter 8 of Spring MVC Cookbook
+Please refer to the chapter 8 of Spring MVC Cookbook for instruction
 
-Otherwise:
+Otherwise, for Linux / MacOS:
 ```
 wget http://download.redis.io/redis-stable.tar.gz
 tar xvzf redis-stable.tar.gz
@@ -84,9 +84,18 @@ cd redis-stable
 make
 ```
 
-#### Run Redis server
+or for Windows:
+Follow the instruction on https://github.com/ServiceStack/redis-windows until the point 4 (Run redis-cli.exe to connect to your redis instance)
 
+#### Run Redis server
+On Linux / Mac OS:
 `$ src/redis-server`
+
+On Windows:
+```
+cd c:\redis
+redis-cli.exe
+```
 
 #### Run the app
 Call for the URL http://cloudstreetmarket.com in your favourite browser (Chrome preferred).
