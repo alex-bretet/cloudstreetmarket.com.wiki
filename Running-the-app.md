@@ -45,7 +45,7 @@ Edit Tomcat /conf/context.xml file and add the following Valve configuration:
 1. Create a "csm" database
 Execute the following query on your local mysql server:
 
-CREATE DATABASE IF NOT EXISTS `#[db.name]` /*!40100 DEFAULT CHARACTER SET utf8 */;
+`CREATE DATABASE IF NOT EXISTS 'csm' /*!40100 DEFAULT CHARACTER SET utf8 */;`
 
 2. Create a technical user, executing the following query:
 `CREATE USER 'csm_tech'@'localhost' IDENTIFIED BY 'csmDB1$55';`
