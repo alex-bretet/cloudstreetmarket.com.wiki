@@ -4,11 +4,11 @@ You must have a %CATALINA_HOME% environment variable pointing to the root direct
 #### Deploy the WARs in Tomcat
 After a mvn `clean install build`
 Copy the wars:
-``
+```
 /workspace/cloudstreetmarket.com/cloudstreetmarket-parent/cloudstreetmarket-api/api.war
 /workspace/cloudstreetmarket.com/cloudstreetmarket-parent/cloudstreetmarket-webapp/target/portal.war
 /workspace/cloudstreetmarket.com/cloudstreetmarket-parent/cloudstreetmarket-websocket/target/ws.war
-
+```
 Paste them in the `/webapps` directory of your tomcat.
 
 #### How to emulate locally an OAuth2 authentication with Yahoo!
