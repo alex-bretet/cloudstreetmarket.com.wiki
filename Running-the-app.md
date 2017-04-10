@@ -66,13 +66,17 @@ This will change the RabbitMQ port from /127.0.0.1:52144 => /127.0.0.1:61613
 
 #### Install the Redis Server
 Please refer to the chapter 8 of Spring MVC Cookbook
+
 Otherwise:
+```
 wget http://download.redis.io/redis-stable.tar.gz
 tar xvzf redis-stable.tar.gz
 cd redis-stable
 make
+```
 
 #### Run Redis server
+
 `$ src/redis-server`
 
 #### Run the app
