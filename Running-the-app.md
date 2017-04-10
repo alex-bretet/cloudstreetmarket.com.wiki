@@ -2,8 +2,7 @@
 You must have a %CATALINA_HOME% environment variable pointing to the root directory of a Tomcat8.
 
 #### Deploy the WARs in Tomcat
-After a mvn `clean install build`
-Copy the wars:
+After a mvn `clean install build`, copy the wars:
 ```
 /workspace/cloudstreetmarket.com/cloudstreetmarket-parent/cloudstreetmarket-api/api.war
 /workspace/cloudstreetmarket.com/cloudstreetmarket-parent/cloudstreetmarket-webapp/target/portal.war
