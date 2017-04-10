@@ -40,14 +40,13 @@ Edit Tomcat /conf/context.xml file and add the following Valve configuration:
 * [tomcat-redis-session-manager-2.0-tomcat-8.jar](https://github.com/alex-bretet/cloudstreetmarket.com/blob/master/app/tomcat/lib/tomcat-redis-session-manager-2.0-tomcat-8.jar) Generated from [the fork](https://github.com/alex-bretet/tomcat-redis-session-manager ) / Not tested in production yet
 
 #### Install and run MySQL Server 
-_Because HSQLDB was only embedded until [v7.0.0.RELEASE](https://github.com/alex-bretet/cloudstreetmarket.com/releases/tag/v7.0.0.RELEASE)_
-
-In MySQL Server:
 
 1. Create a "csm" database
-2. Create a technical user identified by the credentials defined in the config file [csmcore-config.xml](https://github.com/alex-bretet/cloudstreetmarket.com/blob/master/cloudstreetmarket-parent/cloudstreetmarket-core/src/main/resources/META-INF/spring/csmcore-config.xml) and the properties file [cloudstreetmarket.properties](https://github.com/alex-bretet/cloudstreetmarket.com/blob/master/app/cloudstreetmarket.properties)
+Execute the following query on your local mysql server:
 
-Basically:
+CREATE DATABASE IF NOT EXISTS `#[db.name]` /*!40100 DEFAULT CHARACTER SET utf8 */;
+
+2. Create a technical user, executing the following query:
 `CREATE USER 'csm_tech'@'localhost' IDENTIFIED BY 'csmDB1$55';`
 
 `GRANT ALL PRIVILEGES ON * . * TO 'csm_tech'@'localhost';`
