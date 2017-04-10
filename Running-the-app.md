@@ -48,6 +48,7 @@ Execute the following query on your local mysql server:
 `CREATE DATABASE IF NOT EXISTS 'csm' /*!40100 DEFAULT CHARACTER SET utf8 */;`
 
 2. Create a technical user, executing the following query:
+
 `CREATE USER 'csm_tech'@'localhost' IDENTIFIED BY 'csmDB1$55';`
 
 `GRANT ALL PRIVILEGES ON * . * TO 'csm_tech'@'localhost';`
