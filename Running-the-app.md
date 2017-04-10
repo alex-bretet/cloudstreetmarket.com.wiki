@@ -103,7 +103,9 @@ redis-cli.exe
 
 #### Start the Tomcat Server
 In your Tomcat installation directory, execute: 
+
 `/bin/startup.bat` on Windows
+
 `/bin/startup.sh` on Linux / Mac OS
 
 #### Run the app
