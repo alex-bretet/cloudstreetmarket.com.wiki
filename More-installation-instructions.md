@@ -40,6 +40,7 @@ In MySQL Server:
 
 Basically:
 `CREATE USER 'csm_tech'@'localhost' IDENTIFIED BY 'csmDB15';`
+
 `GRANT ALL PRIVILEGES ON * . * TO 'csm_tech'@'localhost';`
 
 #### Install RabbitMQ Server. 
