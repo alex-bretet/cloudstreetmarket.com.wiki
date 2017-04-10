@@ -1,5 +1,15 @@
 #### Install Tomcat 8
-Deploy the 3 generated wars (portal, api & ws)
+You must have a %CATALINA_HOME% environment variable pointing to the root directory of a Tomcat8.
+
+#### Deploy the WARs in Tomcat
+After a mvn `clean install build`
+Copy the wars:
+``
+/workspace/cloudstreetmarket.com/cloudstreetmarket-parent/cloudstreetmarket-api/api.war
+/workspace/cloudstreetmarket.com/cloudstreetmarket-parent/cloudstreetmarket-webapp/target/portal.war
+/workspace/cloudstreetmarket.com/cloudstreetmarket-parent/cloudstreetmarket-websocket/target/ws.war
+
+Paste them in the `/webapps` directory of your tomcat.
 
 #### How to emulate locally an OAuth2 authentication with Yahoo!
 Add the following host alias entry to your local machine 
