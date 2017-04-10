@@ -43,6 +43,18 @@ Basically:
 
 `GRANT ALL PRIVILEGES ON * . * TO 'csm_tech'@'localhost';`
 
+#### Migrate the DB to the latest version of the schema
+1. Install Maven 3 on your computer
+2. Run the following command:
+`mvn clean install -Pcsm_dev`
+
+You should see the following steps in the Maven build stacktrace:
+`[INFO] Creating schema "csm" ...`
+`[INFO] Creating Metadata table: "csm"."schema_version"`
+`[INFO] Current version of schema "csm": 0`
+`[INFO] Migrating schema "csm" to version 1.0`
+`[INFO] Successfully applied 1 migration to schema "csm" (execution time 00:00.883s).`
+
 #### Install RabbitMQ Server. 
 1. Create a JMS_USER_ACTIVITY queue
 2. Enable rabbitmq_stomp plugin with the command line:
