@@ -1,5 +1,6 @@
 #### Install Tomcat 8
-You must have a %CATALINA_HOME% environment variable pointing to the root directory of a Tomcat8.
+From the official website: https://tomcat.apache.org/download-80.cgi, download the appropriate archive and unpack it in your preferred location.
+Set a %CATALINA_HOME% (or $CATALINA_HOME) environment variable pointing to the root directory of a Tomcat8.
 
 #### Deploy the WARs in Tomcat
 After a mvn `clean install build`, copy the wars:
@@ -98,6 +99,11 @@ On Windows, execute the following command:
 cd c:\redis
 redis-cli.exe
 ```
+
+#### Start the Tomcat Server
+In your Tomcat installation directory, execute: 
+`/bin/startup.bat` on Windows
+`/bin/startup.sh` on Linux / Mac OS
 
 #### Run the app
 Call for the URL http://cloudstreetmarket.com in your favourite browser (Chrome preferred).
