@@ -65,9 +65,12 @@ You should see the following steps in the Maven build stacktrace:
 [INFO] Migrating schema "csm" to version 1.0
 [INFO] Successfully applied 1 migration to schema "csm" (execution time 00:00.883s).
 ```
-#### Install RabbitMQ Server. 
-1. Create a JMS_USER_ACTIVITY queue
-2. Enable rabbitmq_stomp plugin with the command line:
+#### Install RabbitMQ Server.
+1. If you are on Windows OS, it is a prerequisite to download and install Erlang (http://erlang.org/download.html)
+2. Then (for all OS), follow the instruction on https://www.rabbitmq.com/download.html
+
+3. Create a JMS_USER_ACTIVITY queue
+4. Enable rabbitmq_stomp plugin with the command line:
 ```
 $ rabbitmq-plugins enable rabbitmq_stomp
 ```
@@ -88,10 +91,10 @@ or for Windows:
 Follow the instruction on https://github.com/ServiceStack/redis-windows until the point 4 (Run redis-cli.exe to connect to your redis instance)
 
 #### Run Redis server
-On Linux / Mac OS:
+On Linux / Mac OS, execute the following command:
 `$ src/redis-server`
 
-On Windows:
+On Windows, execute the following command:
 ```
 cd c:\redis
 redis-cli.exe
